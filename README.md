@@ -231,15 +231,16 @@ Fundamental and advanced concepts for building strong programming foundations.
 - Dictionaries and Sets
 - Conditionals
 - Loops
-- Functions and Recursion
+- Functions
+- Recursion
 - Comprehensions
-- Iterators and Generators
 - Modules and Packages
+- Iterators and Generators
+- Exception Handling
+- File I/O
 - Procedural Programming
 - Algorithms
 - Functional Programming
-- File I/O
-- Exception Handling
 - Testing and Debugging
 
 #### 📦 Object-Oriented Programming
